@@ -1,0 +1,19 @@
+<%@page language="java"%>
+<html>
+<body>
+<h1>HELLO WORLD!!</h2>
+<form action="add" method="post">
+
+    Number 1:
+
+    <input type="number" name="num1"><br><br>
+
+    Number 2:
+
+    <input type="number" name="num2"><br><br>
+
+    <input type="submit" value="Add">
+
+</form>
+</body>
+</html>
